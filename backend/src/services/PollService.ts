@@ -30,7 +30,7 @@ export class PollService {
     ).exec();
   }
 
-  async getPollResults(pollId: string) {
+  async getPollResults(pollId: any) {
     const poll = await PollModel.findById(pollId).lean();
     if (!poll) return null;
 
